@@ -29,3 +29,6 @@ The next step (which is not automatic for good reasons) is to publish the releas
 ```
 ./gradlew publish
 ```
+
+## Modifying
+To modify the release process, please edit the [ReleaseTask](https://github.com/DirectMyFile/JPower/blob/develop/buildSrc/src/main/groovy/jpower/gradle/ReleaseTask.groovy) class in the buildSrc project.
