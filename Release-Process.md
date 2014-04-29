@@ -11,11 +11,12 @@ Run the following command:
 ```
 
 This command will do the following:
+- Pulls from GitHub
 - Push any new commits to GitHub
 - Create a new tag on the current commit in the format of 'v{VERSION}'
 - Push the new tag to GitHub
 - Checkout the master branch
-- Fast-forward the master branch to the created tag
+- Rebases master on the newly created tag
 - Re-checkout the develop branch
 - Push the master branch to GitHub
 - Update the gradle.properties to the next version (see [Versioning](https://github.com/DirectMyFile/JPower/wiki/Versioning))
