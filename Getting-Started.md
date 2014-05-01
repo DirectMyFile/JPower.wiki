@@ -1,7 +1,7 @@
 ## Gradle
 add the following to your `build.gradle` file.
 
-```gradle
+```groovy
 repositories {
     maven {
         url 'https://oss.sonatype.org/content/repositories/snapshots/'
