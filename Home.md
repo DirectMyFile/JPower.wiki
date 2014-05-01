@@ -1,3 +1,10 @@
 ## Welcome
 
 JPower is a modular library that takes advantage of [Java 8](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) to make features superior to those provided by [Guava](https://code.google.com/p/guava-libraries/) and [Apache Commons](http://commons.apache.org/).
+
+### Goals
+- Modular: Choose a module for what you need.
+- Generic: Customize it where possible.
+- Simple: Provide reasonable defaults for simple usage.
+- Fast: If it ain't fast it ain't nothin.
+- Usable: Complexity is for losers.
