@@ -1,3 +1,3 @@
-Welcome to the JPower wiki!
+## Welcome
 
-[**Getting Started**](https://github.com/DirectMyFile/JPower/wiki/Getting-Started) **-** [**Tests**](https://github.com/DirectMyFile/JPower/wiki/Tests)
+JPower is a modular library for [Java 8](http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html).
