@@ -1,4 +1,4 @@
-JPower works on a rapid versioning system. This means that versions change a lot, mostly because of the early days of development and large amount of changes.
+JPower works on a rather custom versioning system. A new release is created every one or two months.
 
 ## Format
 The version format is `MAJOR.MINOR.BUGFIX`.
