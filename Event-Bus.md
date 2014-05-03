@@ -33,7 +33,7 @@ public class EventBusExample {
     }
 
     static class Event {
-         public String data;
+        public String data;
     }
 }
 ```
