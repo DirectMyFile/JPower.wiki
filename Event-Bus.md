@@ -17,7 +17,7 @@ public class EventBusExample {
     /* Annotates the method as an event handler */
     @EventHandler
     public void handle(Event event) {
-         System.out.println(event.data);
+        System.out.println(event.data);
     }
 
     public static void main(String[] args) {
