@@ -1,1 +1,1 @@
-Copyright (c) 2014 Logan Gorence
+Written by the JPower Team
