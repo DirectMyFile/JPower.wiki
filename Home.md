@@ -10,4 +10,4 @@ JPower is a modular library that takes advantage of [Java 8](http://www.oracle.c
 - Usable: Complexity is for losers.
 
 ### Components
-- [Workers](https://github.com/DirectMyFile/JPower/wiki/Workers)
+- [Workers](https://github.com/DirectMyFile/JPower/wiki/Workers): A thread that you can push tasks to
