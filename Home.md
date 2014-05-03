@@ -6,5 +6,8 @@ JPower is a modular library that takes advantage of [Java 8](http://www.oracle.c
 - Modular: Choose a module for what you need.
 - Generic: Customize it where possible.
 - Simple: Provide reasonable defaults for simple usage.
-- Fast: If it ain't fast it ain't nothin.
+- Fast: Speed is a feature.
 - Usable: Complexity is for losers.
+
+### Components
+- [Workers](https://github.com/DirectMyFile/JPower/wiki/Workers)
