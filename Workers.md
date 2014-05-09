@@ -3,6 +3,7 @@ A worker is a thread that has a queue of tasks to execute. Tasks can be added, c
 ## Basic Usage
 ```java
 import jpower.core.Worker;
+import jpower.core.Task;
 
 public class WorkerExample {
     public static void main(String[] args) {
