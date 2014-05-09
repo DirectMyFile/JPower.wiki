@@ -10,11 +10,13 @@ public class WorkerExample {
         Worker worker = new Worker();
         /* Starts the worker in a new thread */
         worker.start();
-        /* Add a task to the worker's task queue */
-        worker.addTask(() -> {
+        /* Create a task from a lambda */
+        Task task = () -> {
             System.out.println("Hello from a worker!");
             System.out.println("The current thread is " + Thread.currentThread().getName());
-        });
+        };
+        /* Add a task to the worker's task queue */
+        worker.addTask(tadk);
     }
 }
 ```
