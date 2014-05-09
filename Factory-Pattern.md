@@ -4,7 +4,8 @@ The Factory pattern is quite common. JPower's definition of a Factory is a class
 ```java
 package jpower.core;
 
-public interface Factory<T> {
+public interface Factory<T>
+{
     T create();
 }
 ```
