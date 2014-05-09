@@ -3,7 +3,7 @@
 - Indention: 3 Spaces
 - Braces: On new line
 
-Example:
+**Example**:
 ```java
 public class Test
 {
