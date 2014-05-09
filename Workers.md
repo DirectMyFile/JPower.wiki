@@ -17,7 +17,11 @@ public class WorkerExample {
             System.out.println("The current thread is " + Thread.currentThread().getName());
         };
         /* Add a task to the worker's task queue */
-        worker.addTask(tadk);
+        worker.addTask(task);
+        /* Blocks the current thread until the task queue is empty */
+        worker.waitFor();
+        /* Stops the Worker */
+        worker.stop();
     }
 }
 ```
