@@ -12,3 +12,4 @@ JPower is a modular library that takes advantage of [Java 8](http://www.oracle.c
 ### Modules
 - [Core](https://github.com/DirectMyFile/JPower/wiki/Core-Module): The most useful and simple components.
 - [Event](https://github.com/DirectMyFile/JPower/wiki/Event-Module): Event System
+- [JSON](https://github.com/DirectMyFile/JPower/wiki/JSON-Module): Experimental JSON Serialization and Parsing.
