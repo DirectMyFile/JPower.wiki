@@ -18,3 +18,15 @@ worker.waitFor();
 /* Stops the Worker */
 worker.stop();
 ```
+
+## Task API
+JPower has a powerful task system.
+
+```java
+/* A task can be created from a lambda. */
+Task task = () -> {
+   System.out.println("This is a task");
+   System.out.println("It is amazing.");
+};
+/* Executes the Task */
+task.execute();
