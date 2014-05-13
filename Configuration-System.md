@@ -10,7 +10,7 @@ assert config.get("test").equals("Testing");
 config.save(new File("test.cfg"));
 ```
 `test.cfg` output
-```
+```coffeescript
 # A Basic Test Property
 test: Testing
 ```
