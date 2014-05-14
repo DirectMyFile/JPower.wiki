@@ -10,3 +10,8 @@
       - [ ] Custom Serialization Support
   - [ ] JSON Parsing
     - [ ] Basic JSON Parser
+- [ ] IRC Module Work
+  - [ ] Create Module (depends on Core, Socket, and Event)
+  - [ ] Create IRC Events
+  - [ ] Initial IRC Parser (parses and executes appropriate events)
+  - [ ] Create a ton of tests to ensure stability
