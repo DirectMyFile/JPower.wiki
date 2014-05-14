@@ -1,3 +1,11 @@
 - [ ] Review all code to ensure API Consistency.
 - [ ] Review the Worker Task Queue.
-- [ ] JSON Serialization Completely Working.
+- [ ] JSON Module Work
+  - [ ] JSON Serialization
+    - [ ] Map Serialization
+    - [ ] List Serialization
+    - [ ] Object Serialization
+      - [ ] Custom JSON Key Support
+      - [ ] Custom Serialization Support
+  - [ ] JSON Parsing
+    - [ ] Basic JSON Parser
