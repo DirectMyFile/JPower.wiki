@@ -2,10 +2,11 @@
 - [ ] Review the Worker Task Queue.
 - [ ] JSON Module Work
   - [ ] JSON Serialization
-    - [ ] Map Serialization
-    - [ ] List Serialization
+    - [x] Map Serialization
+    - [x] List Serialization
     - [ ] Object Serialization
-      - [ ] Custom JSON Key Support
+      - [x] Basic Deep Serialization
+      - [x] Custom JSON Key Support
       - [ ] Custom Serialization Support
   - [ ] JSON Parsing
     - [ ] Basic JSON Parser
