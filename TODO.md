@@ -1,5 +1,5 @@
-- [ ] Review all code to ensure API Consistency.
-- [ ] Review the Worker Task Queue.
+- [ ] Review all code to ensure API Consistency
+- [ ] Review the Worker Task Queue
 - [ ] JSON Module Work
   - [ ] JSON Serialization
     - [x] Map Serialization
