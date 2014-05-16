@@ -1,0 +1,1 @@
+Originally JPower was going to use doxygen. However, the tool is a bit sketchy in my (kaendfinger) opinion. Therefore, we now use regular Javadoc.
