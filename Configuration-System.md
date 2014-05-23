@@ -15,7 +15,7 @@ The following is not yet supported:
 - Nested Maps
 
 The Config Format is a strict single map of a key to a value.
-```yaml
+
 ### Basics
 ```java
 Configuration config = new Configuration();
