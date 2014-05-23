@@ -37,3 +37,53 @@ public class EventBusExample {
     }
 }
 ```
+
+## Remote Event Bus
+
+The remote event bus is an advanced variant of the normal event bus with a Client and Server implementation.
+
+**NOTE**: To send events across the network, the event must implement `Serializable`. If it does not implement `Serializable`, it will only be local.
+
+### Generic Usage
+
+### Event
+```java
+public class BasicEvent implements Serializable {
+    private String message;
+    
+    public BasicEvent(String message) {
+        this.message = message;
+    }
+
+    public String message() {
+        return message;
+    }
+}
+```
+
+#### Client
+```java
+public class Client {
+    @EventHandler
+    public static void handle(BasicEvent event) {
+        System.out.println(event.message());
+    }
+
+    public static void main(String[] args) {
+        ClientEventBus eventBus = new ClientEventBus("127.0.0.1", 7540);
+        boolean connected;
+        while (!connected) {
+            try {
+                eventBus.connect();
+            } catch (Exception e) {
+                
+            }
+            connected = true;
+        }
+        eventBus.post(new BasicEvent("This is the message :D"));
+    }
+}
+```
+
+#### Server
+**TBD**
