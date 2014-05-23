@@ -1,6 +1,6 @@
 JPower contains a very powerful configuration system with a subset of YAML.
 
-### Format
+## File Format
 Comments are allowed in Bash Style.
 
 The Config can be parsed with a YAML Parser for compatibility.
@@ -16,7 +16,7 @@ The following is not yet supported:
 
 The Config Format is a strict single map of a key to a value.
 
-### Basics
+## Basics
 ```java
 Configuration config = new Configuration();
 Property prop = config.getProperty("test");
