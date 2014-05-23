@@ -26,6 +26,7 @@ public class TaskFactory implements Factory<Task>
    @Override
    public Task create()
    {
+      /* Equivalent to: return () -> original.execute(); */
       return original::execute;
    }
 }
