@@ -1,18 +1,12 @@
-JPower contains a very powerful configuration system with a subset of YAML.
+JPower contains a very powerful configuration system.
 
 ## File Format
 Comments are allowed in Bash Style.
 
-The Config can be parsed with a YAML Parser for compatibility.
-
-```yaml
-# Comment
-key: value
 ```
-
-The following is not yet supported:
-- Arrays
-- Nested Maps
+# Comment
+key=value
+```
 
 The Config Format is a strict single map of a key to a value.
 
@@ -28,5 +22,5 @@ config.save(new File("test.cfg"));
 `test.cfg` output
 ```yaml
 # A Basic Test Property
-test: Testing
+test=Testing
 ```
