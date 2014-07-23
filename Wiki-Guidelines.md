@@ -15,5 +15,8 @@ Ensure before you save the page that the markup shows as you would like it.
 ### Do not post random stuff
 This wiki is for JPower ONLY! Any other stuff WILL be removed.
 
+### Keep it family friendly!
+We applaud people who are under 18 as developers! DirectCode was founded by people under 18, so that proves that it is reasonable to do this.
+
 ### Have Fun
 Writing wiki pages can be fun if you make it fun!
