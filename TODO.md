@@ -15,7 +15,8 @@
   - [x] Create Simple IRC Events
   - [ ] Create Advanced IRC Events
   - [x] Initial IRC Parser (parses and executes appropriate events)
+  - [ ] Add support for nick-already-in-use
   - [ ] Create a ton of tests to ensure stability
 - [ ] Plugins Module
-  - [ ] Craete Module (depends on Core, and Event)
+  - [ ] Create Module (depends on Core, and Event)
   - [ ] Use a ClassLoader to dynamically load and unload plugins
