@@ -11,7 +11,11 @@
   - [ ] JSON Parsing
     - [ ] Basic JSON Parser
 - [ ] IRC Module Work
-  - [ ] Create Module (depends on Core, Socket, and Event)
-  - [ ] Create IRC Events
-  - [ ] Initial IRC Parser (parses and executes appropriate events)
+  - [x] Create Module (depends on Core, Socket, and Event)
+  - [x] Create Simple IRC Events
+  - [ ] Create Advanced IRC Events
+  - [x] Initial IRC Parser (parses and executes appropriate events)
   - [ ] Create a ton of tests to ensure stability
+- [ ] Plugins Module
+  - [ ] Craete Module (depends on Core, and Event)
+  - [ ] Use a ClassLoader to dynamically load and unload plugins
