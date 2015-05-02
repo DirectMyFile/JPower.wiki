@@ -1,8 +1,5 @@
 JPower tries to include as many tests as possible to help ensure stability.
 
-## Analyzing Tests
-Tests can be analyzed using the [Jenkins Test Results](https://kaendfinger.ci.cloudbees.com/job/JPower/lastCompletedBuild/testReport/jpower.core.test/) page.
-
 ## Writing Tests
 Tests are written with JUnit. All tests are located in a package format of 'jpower.{moduleNameLowercase}.test'
 
