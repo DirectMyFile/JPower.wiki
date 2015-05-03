@@ -1,7 +1,11 @@
-# Gradle
+## Building with JPower
+### Gradle
 
 ```groovy
 repositories {
+    // We use some dependencies from Maven Central.
+    mavenCentral()
+    // We host our own Maven repository.
     maven {
         name = "directcode"
         url = "http://nexus.directcode.org/nexus/content/repositories/releases/"
